@@ -5,7 +5,7 @@ Use the following wiki as a template for your own wiki -- note: you will need to
 Determine and document the requirements for the business logic of your web application for the group project.
 
 ### [Introduction and Motivation](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#introduction-and-motivation)
-We started FitFolio because we believe that leading a healthy, active life should be within everyone's reach. With our instant-gratification culture, it's hard for us to stay motivated when it comes to our fitness. FitFolio is here to change that. Our mission is to help you stay committed to your workout routine, leading you toward a healthier, happier you.
+We are starting FitFolio because we believe that leading a healthy, active life should be within everyone's reach. With our instant-gratification culture, it's hard for us to stay motivated when it comes to our fitness. FitFolio is here to change that. Our mission is to help you stay committed to your workout routine, leading you toward a healthier, happier you.
 
 ### [Business Logic Requirements](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#business-logic-requirements)
 Identify your data needs, user interface requirements, key required operations and any data dependencies. Highlight any validity constraints on data, user interface, and operations. Describe any “rules” that will apply. For example:
