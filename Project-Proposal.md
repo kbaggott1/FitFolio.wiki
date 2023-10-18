@@ -1,10 +1,10 @@
 # [Project Name](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#project-name)
 Use the following wiki as a template for your own wiki -- note: you will need to replace all the information here with your own. Your presentation can share the same content as this wiki for the Oct 20th deadline.
 
-[Part A: Project Requirements](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#part-a-project-requirements)
+## [Part A: Project Requirements](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#part-a-project-requirements)
 Determine and document the requirements for the business logic of your web application for the group project.
 
-[Introduction and Motivation](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#introduction-and-motivation)
+## [Introduction and Motivation](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#introduction-and-motivation)
 Give the motivations for your project — what inspired it and what you hope to achieve. This should be in-line with the README you created in the previous part of the milestone.
 
 what kind of problem are you trying to solve
