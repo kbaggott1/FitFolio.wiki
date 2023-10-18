@@ -1,4 +1,4 @@
-#[Project Name](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#project-name)
+# [Project Name](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#project-name)
 Use the following wiki as a template for your own wiki -- note: you will need to replace all the information here with your own. Your presentation can share the same content as this wiki for the Oct 20th deadline.
 
 [Part A: Project Requirements](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#part-a-project-requirements)
