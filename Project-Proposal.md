@@ -8,15 +8,17 @@ Determine and document the requirements for the business logic of your web appli
 Give the motivations for your project — what inspired it and what you hope to achieve. This should be in-line with the README you created in the previous part of the milestone.
 
 - what kind of problem are you trying to solve
-what kind of capability to you want to provide the user
-what kind of experience do you want to give the user.
-[Business Logic Requirements](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#business-logic-requirements)
+- what kind of capability to you want to provide the user
+- what kind of experience do you want to give the user.
+
+### [Business Logic Requirements](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#business-logic-requirements)
 Identify your data needs, user interface requirements, key required operations and any data dependencies. Highlight any validity constraints on data, user interface, and operations. Describe any “rules” that will apply. For example:
 
-all entries must have a name and title, but optionally an image
-all users must have a profile indicating their name, age and seating preference
-all spells must have a type, title and area of effect, but may belong to multiple schools
-all artist names must be unique; no two items may be placed in the same location
+- all entries must have a name and title, but optionally an image
+- all users must have a profile indicating their name, age and seating preference
+- all spells must have a type, title and area of effect, but may belong to multiple schools
+- all artist names must be unique; no two items may be placed in the same location
+
 Note: This is not a set of “features”. This is a description of your acceptance critera, that is, what your application needs to be able to do in order to be considered a success.
 
 [Part B: Interface Requirements](https://github.com/michaelhaaf/5A6-F23-project/wiki/Project-Proposal#part-b-interface-requirements)
