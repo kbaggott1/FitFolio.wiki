@@ -19,9 +19,9 @@ Note: This is not a set of “features”. This is a description of your accepta
 This page lists all the routines with their title and description.
 
 - All Exercise routines are listed on this page
-- Ability to add new routine by clicking a button
 - Routine can be opened by clicking them and you have the option to edit or start a workout
-
+- Ability to add new routine by clicking a button
+ - New routines must
 #### [Routine Viewer](https://github.com/kbaggott1/FitFolio/wiki/Home#routine-viewer)
 This page shows all exercises within a given routine.
 
