@@ -6,14 +6,7 @@
 We are starting FitFolio because we believe that leading a healthy, active life should be within everyone's reach. With our instant-gratification culture, it's hard for us to stay motivated when it comes to our fitness. FitFolio is here to change that. Our mission is to help you stay committed to your workout routine, leading you toward a healthier, happier you.
 
 ### [Business Logic Requirements](https://github.com/kbaggott1/FitFolio/wiki/Home#business-logic-requirements)
-Identify your data needs, user interface requirements, key required operations and any data dependencies. Highlight any validity constraints on data, user interface, and operations. Describe any “rules” that will apply. For example:
-
-- all entries must have a name and title, but optionally an image
-- all users must have a profile indicating their name, age and seating preference
-- all spells must have a type, title and area of effect, but may belong to multiple schools
-- all artist names must be unique; no two items may be placed in the same location
-
-Note: This is not a set of “features”. This is a description of your acceptance critera, that is, what your application needs to be able to do in order to be considered a success.
+All these following criteria must be met by the time the app is complete.
 
 #### [Routine Overview](https://github.com/kbaggott1/FitFolio/wiki/Home#routine-overview)
 This page lists all the routines with their title and description.
@@ -23,17 +16,20 @@ This page lists all the routines with their title and description.
 - Routine can be opened by clicking them and you have the option to edit or start a workout
 - Ability to add new routine by clicking a button
   - New routines must have a name, contain at least one exercise, and optionally a description of the routine
+
 #### [Routine Viewer](https://github.com/kbaggott1/FitFolio/wiki/Home#routine-viewer)
 This page shows all exercises within a given routine.
 
 - All exercises (bicep curls, bench press) are displayed as a list
-- Ability to add a exercise to a routine by clicking a button
 - Number of sets and reps per exercise can be entered when a workout has started
+- Ability to start a routine, this will allow input of sets and reps
+- Ability to add a exercise to a routine by clicking a button
+  - Exercises must have a name, and instructions on how to perform them
 
 #### [About us](https://github.com/kbaggott1/FitFolio/wiki/Home#about-us)
 A static page that contains details about the authors of this project. This page should specify the motivations for creating this application.
 
-- FitFolio mission statement section
+- Section containing FitFolio's mission statement
 - Section describing what FitFolio is
 
 #### [Motivation](https://github.com/kbaggott1/FitFolio/wiki/Home#motivation)
