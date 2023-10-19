@@ -73,15 +73,25 @@ The "Motivation" page is a place where users can go to read about the benefits o
 
 <img src="https://github.com/kbaggott1/FitFolio/assets/98350514/837ec3f4-4af9-4576-ad40-18e9a5b91e94" alt="drawing" width="200"/>
 
+
 #### [Routine Overview Page](https://github.com/kbaggott1/FitFolio/wiki/Home#routine-overview-page)
 The "Routine Preview" page is the main landing page of our application. On this page, users can find a list of all of their routines. From here they can chose to add or delete any of the routines they have. When they decide what workout they wish to follow, users can click on their desired routine and be brought to that page. This page is functional, offering lots of user input and functionality
 
 <img src="https://github.com/kbaggott1/FitFolio/assets/98350514/ff4ba85f-bb1a-427f-88dd-84b2a6c0ac02" alt="drawing" width="200"/>
 
+
 #### [Routine Viewer Page](https://github.com/kbaggott1/FitFolio/wiki/Home#routine-viewer-page)
+The "Routine Viewer" page is the page where users will spend a majority of their time while using FitFolio. This is the page where users can see their workout. From here the user can add or remove exercises as well as edit the name of the routine. This is also the place where they can see and follow their workouts. This page has plenty of interactive and functional content for our users.
+
+<img src="https://github.com/kbaggott1/FitFolio/assets/98350514/09c074b5-f07f-4f64-a5ac-eff252fedd23" alt="drawing" width="200"/>
 
 
 #### [Statistics Page](https://github.com/kbaggott1/FitFolio/wiki/Home#statistics-page)
+The "Statistics" page offers users deep insight into their workout habits. By displaying how much users have worked each muscle group we allow users to modify their workout habits to better distribute their time at the gym. The second section focuses on the time spent working out. This allows users to see if they are hitting their exercise goals. As this page offers various data display formatting, it is interactive.
+
+<img src="https://github.com/kbaggott1/FitFolio/assets/98350514/f576f840-af98-40fe-bfa7-80332c226bd7" alt="drawing" width="200"/>
+
+
 
 ### [Application Features](https://github.com/kbaggott1/FitFolio/wiki/Home#application-features)
 Describe the features of the application. A feature should be discussed in terms of the UI elements, user actions, the back-end functionality and the requirement(s) it is in service of. A feature should be indicated as a “Must-Have” or as a “Nice-to-Have”.
