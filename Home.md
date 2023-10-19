@@ -114,6 +114,8 @@ The code for FitFolio will be composed entirely of Kotlin and JetPack Compose. O
 Indicate the key milestones of the project. You will find the [course calendar](https://michaelhaaf.github.io/5A6-F23/about/calendar) and particularly the [Project Overview](https://michaelhaaf.github.io/5A6-F23/project/01-outline/) useful. Some key milestones to include in your timeline are:
 
 - Milestone 3a: Nov 3
+The primary focus of this milestone is to get all of the pages setup for the application. To simplify navigation this milestone will also require the creation of a navigation bar to allow for easier transition between pages. Only the barebones of the pages needs to be implemented. Content and functionality will be added in later milestones.
+
 - Milestone 3b: Nov 17
 - Milestone 4a: Dec 1
 - Milestone 4b: Dec 7
