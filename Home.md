@@ -62,13 +62,12 @@ Design and document a proposal for a coherent, consistent application that will 
 
 ### [Interface Design](https://github.com/kbaggott1/FitFolio/wiki/Home#interface-design)
 The visual inspiration for FitFilo's user interface can be found in various different fitness apps currently available. These apps include the Nike Workout Club, Hevy Sweat and many others. However, the color palette for our application is something we came up with ourselves. Featuring dark blues, greys and blacks allows the application to not be too abrasive visually while maintaining easy color distinction.
--
-Describe the inspiration for your interface design. Provide detailed mock-ups of the interface, sufficient to identify the aesthetics and key functionality. This section should clearly inform front-end development.
--
+
 
 ### [Mockups](https://github.com/kbaggott1/FitFolio/wiki/Home#mockups)
 
 #### [About Us Page](https://github.com/kbaggott1/FitFolio/wiki/Home#about-us-page)
+The "About Us" page serves to inform the user of exactly what we are trying to achieve with our fitness application. It will contain some text about motivation as developers and the issues we are looking to solve with out app. This page is non-functional, meaning there is no interactivity.
 
 
 #### [Motivation Page](https://github.com/kbaggott1/FitFolio/wiki/Home#motivation-page)
