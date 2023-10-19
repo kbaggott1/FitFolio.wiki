@@ -97,7 +97,7 @@ The "Statistics" page offers users deep insight into their workout habits. By di
 Describe the features of the application. A feature should be discussed in terms of the UI elements, user actions, the back-end functionality and the requirement(s) it is in service of. A feature should be indicated as a “Must-Have” or as a “Nice-to-Have”.
 
 ### [Coding Techniques/technologies:](https://github.com/kbaggott1/FitFolio/wiki/Home#coding-techniquestechnologies)
-The code for FitFolio will be composed entirely of Kotlin and JetPack Compose. Our Kotlin will be used when setting up the Routine and Exercise classes. These will be stored in their own files. Jetpack Compose is used very heavily throughout the project.
+The code for FitFolio will be composed entirely of Kotlin and JetPack Compose. Our Kotlin will be used when setting up the Routine and Exercise classes. These will be stored in their own files. Jetpack Compose is used very heavily throughout the project. For our theming we chose to use the Material Theming package to get the colors and UI remaining consistent. We use  NavHost to navigate between the various pages. To add out top and bottom bars we used the build in Scaffold component. Finally, for user input, we decided to use textFields.
 
 
 ## [Part C: Project Planning](https://github.com/kbaggott1/FitFolio/wiki/Home#part-c-project-planning)
