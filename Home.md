@@ -107,18 +107,18 @@ Ideally, this section of your proposal can link to a set of issues you have crea
 Tasks:
 
 - [ ] [Add Bottom Bar for navigation](https://github.com/kbaggott1/FitFolio/issues/56)
-- [ ] Add "About us" Page [#52](https://github.com/kbaggott1/FitFolio/issues/52)
-1. - [ ] [Add page navigation to the "About us" page](https://github.com/kbaggott1/FitFolio/issues/53)
-2. - [ ] [Add written section in the "About us" page](https://github.com/kbaggott1/FitFolio/issues/54)
-3. - [ ] [Add documentation to the "About us" page](https://github.com/kbaggott1/FitFolio/issues/55)
-- [ ] [Add "Motivation" Page](https://github.com/kbaggott1/FitFolio/issues/62)
-1. - [ ] [Add page navigation to the "Motivation" page](https://github.com/kbaggott1/FitFolio/issues/59)
-2. - [ ] [Add written section in the "Motivation" page](https://github.com/kbaggott1/FitFolio/issues/60)
-3. - [ ] [Add documentation to the "Motivation" page](https://github.com/kbaggott1/FitFolio/issues/61)
-- [ ] [Add "Statistics" Page](https://github.com/kbaggott1/FitFolio/issues/66)
-1. - [ ] [Add page navigation to the "Motivation" page](https://github.com/kbaggott1/FitFolio/issues/63)
-2. - [ ] [Add written section in the "Motivation" page](https://github.com/kbaggott1/FitFolio/issues/64)
-3. - [ ] [Add documentation to the "Motivation" page](https://github.com/kbaggott1/FitFolio/issues/65)
+- [ ] Add "About us" Page [Requirement #52](https://github.com/kbaggott1/FitFolio/issues/52)
+1. - [ ] Add page navigation to the "About us" page [#53](https://github.com/kbaggott1/FitFolio/issues/53)
+2. - [ ] Add written section in the "About us" page [#54](https://github.com/kbaggott1/FitFolio/issues/54)
+3. - [ ] Add documentation to the "About us" page [#55](https://github.com/kbaggott1/FitFolio/issues/55)
+- [ ] Add "Motivation" Page [Requirement #62](https://github.com/kbaggott1/FitFolio/issues/62)
+1. - [ ] Add page navigation to the "Motivation" page [#59](https://github.com/kbaggott1/FitFolio/issues/59)
+2. - [ ] Add written section in the "Motivation" page [#60](https://github.com/kbaggott1/FitFolio/issues/60)
+3. - [ ] Add documentation to the "Motivation" page [#61](https://github.com/kbaggott1/FitFolio/issues/61)
+- [ ] Add "Statistics" Page [Requirement #66](https://github.com/kbaggott1/FitFolio/issues/66)
+1. - [ ] Add page navigation to the "Motivation" page [#63](https://github.com/kbaggott1/FitFolio/issues/63)
+2. - [ ] Add written section in the "Motivation" page [#64](https://github.com/kbaggott1/FitFolio/issues/64)
+3. - [ ] Add documentation to the "Motivation" page [#65](https://github.com/kbaggott1/FitFolio/issues/65)
 
 
 All tasks should be assigned their own anticipated deadline. This is not a hard deadline, but should reflect dependencies and should guide your team’s priorities. For instance, “nice-to-Haves” should generally not be given priority over “must-haves”.
