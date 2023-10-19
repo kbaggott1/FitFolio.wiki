@@ -117,6 +117,11 @@ Take into account Assignment deadlines from the calendar as well. Note: assignme
 1. - [ ] Add page navigation to the "Motivation" page [#63](https://github.com/kbaggott1/FitFolio/issues/63)
 2. - [ ] Add written section in the "Motivation" page [#64](https://github.com/kbaggott1/FitFolio/issues/64)
 3. - [ ] Add documentation to the "Motivation" page [#65](https://github.com/kbaggott1/FitFolio/issues/65)
+- [ ] Set up Database for FitFolio [Requirement #72](https://github.com/kbaggott1/FitFolio/issues/72)
+1. - [ ] Add Users Table to Database [#73](https://github.com/kbaggott1/FitFolio/issues/73)
+2. - [ ] Add Routines Table to Database [#74](https://github.com/kbaggott1/FitFolio/issues/74)
+3. - [ ] Add Exercises Table to Database [#75](https://github.com/kbaggott1/FitFolio/issues/75)
+4. - [ ] Add Workouts Table to Database [#76](https://github.com/kbaggott1/FitFolio/issues/76)
 
 #### Nice to have:
 
