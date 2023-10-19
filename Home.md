@@ -111,16 +111,18 @@ The code for FitFolio will be composed entirely of Kotlin and JetPack Compose. O
 ## [Part C: Project Planning](https://github.com/kbaggott1/FitFolio/wiki/Home#part-c-project-planning)
 
 ### [Timeline](https://github.com/kbaggott1/FitFolio/wiki/Home#timeline)
-Indicate the key milestones of the project. You will find the [course calendar](https://michaelhaaf.github.io/5A6-F23/about/calendar) and particularly the [Project Overview](https://michaelhaaf.github.io/5A6-F23/project/01-outline/) useful. Some key milestones to include in your timeline are:
 
 #### Milestone 3a: Nov 3
 The primary focus of this milestone is to get all of the pages setup for the application. To simplify navigation this milestone will also require the creation of a navigation bar to allow for easier transition between pages. Only the barebones of the pages needs to be implemented. Content and functionality will be added in later milestones.
 
 #### Milestone 3b: Nov 17
-#### Milestone 4a: Dec 1
-#### Milestone 4b: Dec 7
+This milestone is going to be one of the most challenging. Over the course of this milestone we will need to complete the implementation of the bodies and content of the "About Us" and "Motivation" pages. While these should not be technically challenging but they will be time consuming. Another big aspect of this milestone is it's focus on documentation. This will ensure the codebase does not get too messy and unreadable.
 
-Take into account Assignment deadlines from the calendar as well. Note: assignments 2-4 are designed to be complementary with project work — you will be honing skills that you can re-use/adapt for your project naturally throughout the semester. Most classes in late October and throughout November will be available for lab time, as we will have covered most course concepts. Take into account the [Academic Calendar](https://johnabbott.qc.ca/wp-content/uploads/2023/05/DAY_Academic-Calendar_2023-2024_Final_March_2023.pdf) in your planning.
+#### Milestone 4a: Dec 1
+This milestone will focus primarily on the back-end of the application. Tables will be added to the database to allow for the storage of user data. This is of critical importance as the statistics page cannot be implemented without the database.
+
+#### Milestone 4b: Dec 7
+The final milestone of the project boasts some of the most challenging to implement features of the entire application. The statistics page needs to be fully implemented and documented using the database finished in the previous sprint. This milestone will also have many optional "nice-to-have" features such as modifying the motivational quotes to use an API or adding sample workouts for the users.
 
 ### [Tasking plan](https://github.com/kbaggott1/FitFolio/wiki/Home#tasking-plan)
 
