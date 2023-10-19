@@ -101,8 +101,6 @@ The code for FitFolio will be composed entirely of Kotlin and JetPack Compose. O
 
 
 ## [Part C: Project Planning](https://github.com/kbaggott1/FitFolio/wiki/Home#part-c-project-planning)
-The code for FitFolio will be composed entirely of Kotlin and JetPack Compose. Our Kotlin will be used when setting up the Routine and Exercise classes. These will be stored in their own files. Jetpack Compose is used very heavily throughout the project. For our theming we chose to use the Material Theming package to get the colors and UI remaining consistent. We use  NavHost to navigate between the various pages. To add out top and bottom bars we used the build in Scaffold component. Finally, for user input, we decided to use textFields.
-
 
 ### [Timeline](https://github.com/kbaggott1/FitFolio/wiki/Home#timeline)
 Indicate the key milestones of the project. You will find the [course calendar](https://michaelhaaf.github.io/5A6-F23/about/calendar) and particularly the [Project Overview](https://michaelhaaf.github.io/5A6-F23/project/01-outline/) useful. Some key milestones to include in your timeline are:
