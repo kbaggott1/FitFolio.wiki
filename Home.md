@@ -9,7 +9,7 @@ We are starting FitFolio because we believe that leading a healthy, active life 
 All these following criteria must be met by the time the app is complete.
 
 #### Database
-We need to store all information in a database
+We need to store all information in a database.
 
 - Users table
 - Routines table
