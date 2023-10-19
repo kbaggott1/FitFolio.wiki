@@ -95,6 +95,12 @@ Ideally, this section of your proposal can link to a set of issues you have crea
 All tasks should be assigned their own anticipated deadline. This is not a hard deadline, but should reflect dependencies and should guide your team’s priorities. For instance, “nice-to-Haves” should generally not be given priority over “must-haves”.
 
 ### [Coordination plan](https://github.com/kbaggott1/FitFolio/wiki/Home#coordination-plan)
-Indicate how your team will work together on this project, including coding coordination (e.g., git), document coordination (e.g., git, google doc, sharepoint, etc) and communication coordination (e.g., discord, in-person meetings, etc.). The coordination plan should include a schedule of planned meetings or shared coding sessions for ensuring the team stays on track.
+Meetings between teammates to organize and hash out critical details and tasks are of critical importance. Therefore, we have developed an in-depth co-ordination plan for this project. Version control for our project will be done using Git and GitHub. These platforms offer proved version control technology as well as many other additional services we will be taking full advantage of. 
 
-Note: If the coordination plan does not feel like it will work for you (e.g., teammates want to work on the weekend but you have a part-time job), then this is the time to be up-front and tell them what you can commit to and what you can’t (e.g., willing to stay after class twice a week to meet since you can’t make weekends).
+Project tasks and requirements can be found in the "Projects" section of this repo. From there, our collaborators can select what tasks they are going to work on by assigning it to themselves and moving the task into the "In Progress" section. This will prevent other people from working on the same thing by accident.
+
+Finally, our plan has allowed for a minimum of two meetings a week. These consistent meetings will ensure that questions get answered and any confusion is cleared up before it becomes a significant issue. Of course, as the project progresses, it may become apparent that two meetings are not enough. Since we are using discord, having extra impromptu meetings is not an issue whatsoever.
+
+Meeting Schedule
+- Tuesdays 7pm - 9pm
+- Thursdays 7pm - 9pm
