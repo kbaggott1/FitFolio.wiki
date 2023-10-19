@@ -1,8 +1,6 @@
 # [FitFolio](https://github.com/kbaggott1/FitFolio/wiki/Home#FitFolio)
-Use the following wiki as a template for your own wiki -- note: you will need to replace all the information here with your own. Your presentation can share the same content as this wiki for the Oct 20th deadline.
 
 ## [Part A: Project Requirements](https://github.com/kbaggott1/FitFolio/wiki/Home#part-a-project-requirements)
-Determine and document the requirements for the business logic of your web application for the group project.
 
 ### [Introduction and Motivation](https://github.com/kbaggott1/FitFolio/wiki/Home#introduction-and-motivation)
 We are starting FitFolio because we believe that leading a healthy, active life should be within everyone's reach. With our instant-gratification culture, it's hard for us to stay motivated when it comes to our fitness. FitFolio is here to change that. Our mission is to help you stay committed to your workout routine, leading you toward a healthier, happier you.
