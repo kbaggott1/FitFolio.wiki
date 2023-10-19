@@ -120,6 +120,7 @@ Take into account Assignment deadlines from the calendar as well. Note: assignme
 
 #### Nice to have:
 
+- [ ] Motivational Quote of the day in "Motivation" Page [#71](https://github.com/kbaggott1/FitFolio/issues/71)
 
 All tasks should be assigned their own anticipated deadline. This is not a hard deadline, but should reflect dependencies and should guide your team’s priorities. For instance, “nice-to-Haves” should generally not be given priority over “must-haves”.
 
