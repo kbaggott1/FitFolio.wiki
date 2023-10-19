@@ -104,6 +104,9 @@ Indicate, as much as possible, all the tasks involved in the project and who tho
 
 Ideally, this section of your proposal can link to a set of issues you have created on GitHub.
 
+Tasks:
+-[] s
+
 All tasks should be assigned their own anticipated deadline. This is not a hard deadline, but should reflect dependencies and should guide your team’s priorities. For instance, “nice-to-Haves” should generally not be given priority over “must-haves”.
 
 ### [Coordination plan](https://github.com/kbaggott1/FitFolio/wiki/Home#coordination-plan)
