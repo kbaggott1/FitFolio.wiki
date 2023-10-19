@@ -61,10 +61,26 @@ A bottom bar with different buttons will be used to switch between pages when cl
 Design and document a proposal for a coherent, consistent application that will meet the business logic requirements defined in Part A, as well as the technical, functional and soft requirements of the project
 
 ### [Interface Design](https://github.com/kbaggott1/FitFolio/wiki/Home#interface-design)
+The visual inspiration for FitFilo's user interface can be found in various different fitness apps currently available. These apps include the Nike Workout Club, Hevy Sweat and many others. However, the color palette for our application is something we came up with ourselves. Featuring dark blues, greys and blacks allows the application to not be too abrasive visually while maintaining easy color distinction.
+-
 Describe the inspiration for your interface design. Provide detailed mock-ups of the interface, sufficient to identify the aesthetics and key functionality. This section should clearly inform front-end development.
+-
 
-- A mock-up should be given for each key feature.
-- Mockups may be created with computer software or hand-drawn.
+### [Mockups](https://github.com/kbaggott1/FitFolio/wiki/Home#mockups)
+
+#### [About Us Page](https://github.com/kbaggott1/FitFolio/wiki/Home#about-us-page)
+
+
+#### [Motivation Page](https://github.com/kbaggott1/FitFolio/wiki/Home#motivation-page)
+
+
+#### [Routine Overview Page](https://github.com/kbaggott1/FitFolio/wiki/Home#routine-overview-page)
+
+
+#### [Routine Viewer Page](https://github.com/kbaggott1/FitFolio/wiki/Home#routine-viewer-page)
+
+
+#### [Statistics Page](https://github.com/kbaggott1/FitFolio/wiki/Home#statistics-page)
 
 ### [Application Features](https://github.com/kbaggott1/FitFolio/wiki/Home#application-features)
 Describe the features of the application. A feature should be discussed in terms of the UI elements, user actions, the back-end functionality and the requirement(s) it is in service of. A feature should be indicated as a “Must-Have” or as a “Nice-to-Have”.
