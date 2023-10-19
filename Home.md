@@ -100,11 +100,8 @@ Indicate the key milestones of the project. You will find the [course calendar](
 Take into account Assignment deadlines from the calendar as well. Note: assignments 2-4 are designed to be complementary with project work — you will be honing skills that you can re-use/adapt for your project naturally throughout the semester. Most classes in late October and throughout November will be available for lab time, as we will have covered most course concepts. Take into account the [Academic Calendar](https://johnabbott.qc.ca/wp-content/uploads/2023/05/DAY_Academic-Calendar_2023-2024_Final_March_2023.pdf) in your planning.
 
 ### [Tasking plan](https://github.com/kbaggott1/FitFolio/wiki/Home#tasking-plan)
-Indicate, as much as possible, all the tasks involved in the project and who those tasks are assigned to. You should break tasks up into subtasks as appropriate. For each task, create an issue on your GitHub Project that corresponds to that task. Each issue should be detailed with a short prose description at least one sentence long. As much as possible, indicate any dependencies between tasks.
 
-Ideally, this section of your proposal can link to a set of issues you have created on GitHub.
-
-Tasks:
+#### Must have:
 
 - [ ] Add Bottom Bar for navigation [#56](https://github.com/kbaggott1/FitFolio/issues/56)
 
@@ -120,6 +117,8 @@ Tasks:
 1. - [ ] Add page navigation to the "Motivation" page [#63](https://github.com/kbaggott1/FitFolio/issues/63)
 2. - [ ] Add written section in the "Motivation" page [#64](https://github.com/kbaggott1/FitFolio/issues/64)
 3. - [ ] Add documentation to the "Motivation" page [#65](https://github.com/kbaggott1/FitFolio/issues/65)
+
+#### Nice to have:
 
 
 All tasks should be assigned their own anticipated deadline. This is not a hard deadline, but should reflect dependencies and should guide your team’s priorities. For instance, “nice-to-Haves” should generally not be given priority over “must-haves”.
