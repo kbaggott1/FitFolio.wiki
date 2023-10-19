@@ -16,7 +16,36 @@ Identify your data needs, user interface requirements, key required operations a
 Note: This is not a set of “features”. This is a description of your acceptance critera, that is, what your application needs to be able to do in order to be considered a success.
 
 #### [Routine Overview](https://github.com/kbaggott1/FitFolio/wiki/Home#routine-overview)
-test
+This page lists all the routines with their title and description.
+
+- All Exercise routines are listed on this page
+- Ability to add new routine by clicking a button
+- Routine can be opened by clicking them and you have the option to edit or start a workout
+
+#### [Routine Viewer](https://github.com/kbaggott1/FitFolio/wiki/Home#routine-viewer)
+This page shows all exercises within a given routine.
+
+- All exercises (bicep curls, bench press) are displayed as a list
+- Ability to add a exercise to a routine by clicking a button
+- Number of sets and reps per exercise can be entered when a workout has started
+
+#### [About us](https://github.com/kbaggott1/FitFolio/wiki/Home#about-us)
+A static page that contains details about the authors of this project. This page should specify the motivations for creating this application.
+
+- FitFolio mission statement section
+- Section describing what FitFolio is
+
+#### [Motivation](https://github.com/kbaggott1/FitFolio/wiki/Home#motivation)
+A static page that should have some motivational quotes, tips on how to stay motivated and how to maintain a strong healthy mindset.
+
+- Section explaining why people should exercise and the benefits of it
+- Section containing a list of motivational quotes
+
+#### [Statistics](https://github.com/kbaggott1/FitFolio/wiki/Home#statistics)
+A page containing graphs and stats showcasing interesting/useful data of your workouts.
+
+- A pie chart for what muscle groups are worked out the most
+
 
 ## [Part B: Interface Requirements](https://github.com/kbaggott1/FitFolio/wiki/Home#part-b-interface-requirements)
 Design and document a proposal for a coherent, consistent application that will meet the business logic requirements defined in Part A, as well as the technical, functional and soft requirements of the project
