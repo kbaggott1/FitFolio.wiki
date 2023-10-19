@@ -97,9 +97,8 @@ The "Statistics" page offers users deep insight into their workout habits. By di
 Describe the features of the application. A feature should be discussed in terms of the UI elements, user actions, the back-end functionality and the requirement(s) it is in service of. A feature should be indicated as a “Must-Have” or as a “Nice-to-Have”.
 
 ### [Coding Techniques/technologies:](https://github.com/kbaggott1/FitFolio/wiki/Home#coding-techniquestechnologies)
-The core coding techniques and technologies that will be used should be documented. Document these even if they are largely in line with what we have done in class (i.e., state explicitly that you are using the Jetpack Compose framework). If you are planning to use methods not covered in class, document them in sufficient detail to inform development. Take a look at the [sample compose apps](https://github.com/android/compose-samples/tree/main) we saw in Milestone 1 for inspiration.
+The code for FitFolio will be composed entirely of Kotlin and JetPack Compose. Our Kotlin will be used when setting up the Routine and Exercise classes. These will be stored in their own files. Jetpack Compose is used very heavily throughout the project.
 
-The goal of this design section is to be as comprehensive as possible in specifying what you will implement and how. But, you are allowed to adapt things as appropriate as development proceeds. E.g., a technique turns out to be too hard, a 3rd party tool doesn’t meet the need the way you thought it would, you identify a new technique that could add some interesting functionality, etc.
 
 ## [Part C: Project Planning](https://github.com/kbaggott1/FitFolio/wiki/Home#part-c-project-planning)
 Create a development plan for successfully completing the project. The plan must include a timeline, a tasking plan and a coordination plan
