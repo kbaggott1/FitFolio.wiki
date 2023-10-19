@@ -45,6 +45,16 @@ A static page that should have some motivational quotes, tips on how to stay mot
 A page containing graphs and stats showcasing interesting/useful data of your workouts.
 
 - A pie chart for what muscle groups are worked out the most
+- Information about average time to complete workouts
+- Information about average hours spent doing routines per week
+
+#### [Bottom Navigation Bar](https://github.com/kbaggott1/FitFolio/wiki/Home#bottom-navigation-bar)
+A bottom bar with different buttons will be used to switch between pages when clicked
+
+- A button for routines, this will bring you to the routine overview page
+- A button for the statistics page
+- A button for the about us page
+- A button for the motivation page
 
 
 ## [Part B: Interface Requirements](https://github.com/kbaggott1/FitFolio/wiki/Home#part-b-interface-requirements)
