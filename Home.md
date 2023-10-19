@@ -19,6 +19,7 @@ Note: This is not a set of “features”. This is a description of your accepta
 This page lists all the routines with their title and description.
 
 - All Exercise routines are listed on this page
+  - All routines listed must display it's name and description
 - Routine can be opened by clicking them and you have the option to edit or start a workout
 - Ability to add new routine by clicking a button
   - New routines must have a name, contain at least one exercise, and optionally a description of the routine
