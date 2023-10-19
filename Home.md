@@ -8,6 +8,14 @@ We are starting FitFolio because we believe that leading a healthy, active life 
 ### [Business Logic Requirements](https://github.com/kbaggott1/FitFolio/wiki/Home#business-logic-requirements)
 All these following criteria must be met by the time the app is complete.
 
+#### Database
+We need to store all information in a database
+
+- Users table
+- Routines table
+- Exercises table
+- Workouts table
+
 #### [Routine Overview](https://github.com/kbaggott1/FitFolio/wiki/Home#routine-overview)
 This page lists all the routines with their title and description.
 
