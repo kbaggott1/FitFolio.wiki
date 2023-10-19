@@ -108,7 +108,7 @@ Tasks:
 
 - [ ] [Add Bottom Bar for navigation](https://github.com/kbaggott1/FitFolio/issues/56)
 - [ ] [Add "About us" Page](https://github.com/kbaggott1/FitFolio/issues/52)
-- - [ ] [Add page navigation to the "About us" page](https://github.com/kbaggott1/FitFolio/issues/53)
+&rarr - [ ] [Add page navigation to the "About us" page](https://github.com/kbaggott1/FitFolio/issues/53)
 - - [ ] [Add written section in the "About us" page](https://github.com/kbaggott1/FitFolio/issues/54)
 - - [ ] [Add documentation to the "About us" page](https://github.com/kbaggott1/FitFolio/issues/55)
 - [ ] [Add "Motivation" Page](https://github.com/kbaggott1/FitFolio/issues/62)
