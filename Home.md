@@ -144,10 +144,10 @@ The final milestone of the project boasts some of the most challenging to implem
 1. - [ ] Add page navigation to the "Motivation" page [#59](https://github.com/kbaggott1/FitFolio/issues/59)
 2. - [ ] Add written section in the "Motivation" page [#60](https://github.com/kbaggott1/FitFolio/issues/60)
 3. - [ ] Add documentation to the "Motivation" page [#61](https://github.com/kbaggott1/FitFolio/issues/61)
-- [ ] Add "Statistics" Page [Requirement #66](https://github.com/kbaggott1/FitFolio/issues/66)
-1. - [ ] Add page navigation to the "Motivation" page [#63](https://github.com/kbaggott1/FitFolio/issues/63)
-2. - [ ] Add written section in the "Motivation" page [#64](https://github.com/kbaggott1/FitFolio/issues/64)
-3. - [ ] Add documentation to the "Motivation" page [#65](https://github.com/kbaggott1/FitFolio/issues/65)
+- [ ] Add "Login" Page [Requirement #66](https://github.com/kbaggott1/FitFolio/issues/66)
+1. - [ ] Add page navigation to the "Login" page [#63](https://github.com/kbaggott1/FitFolio/issues/63)
+2. - [ ] Add written section in the "Login" page [#64](https://github.com/kbaggott1/FitFolio/issues/64)
+3. - [ ] Add documentation to the "Login" page [#65](https://github.com/kbaggott1/FitFolio/issues/65)
 
 #### Nice to have:
 
