@@ -98,7 +98,7 @@ The "Routine Viewer" page is the page where users will spend a majority of their
 #### [Login/Signup Page](https://github.com/kbaggott1/FitFolio/wiki/Home#login-page)
 The "Login/Signup" page offers users the choice to either login or signup to our application. They default option selected is login, which prompts the user to enter their email and password. If they input an incorrect email or password they will be notified of this through input validation. If they chose to sign up, they will be prompted with those same two options as well as a confirm password textbox, this also features input validation.
 
-<img src="https://github.com/kbaggott1/FitFolio/assets/98350514/f576f840-af98-40fe-bfa7-80332c226bd7" alt="drawing" width="200"/>
+<img alt="LoginPage" src="https://github.com/kbaggott1/FitFolio/assets/98350514/259412a8-5497-4ca4-ae0c-34baf8d11f24" width="200">
 
 
 
