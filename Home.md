@@ -132,6 +132,8 @@ The final milestone of the project boasts some of the most challenging to implem
 1. - [x] Add Users Table to Database [#73](https://github.com/kbaggott1/FitFolio/issues/73)
 2. - [x] Add Routines Table to Database [#74](https://github.com/kbaggott1/FitFolio/issues/74)
 3. - [x] Add Exercises Table to Database [#75](https://github.com/kbaggott1/FitFolio/issues/75)
+4. - [x] Create Users Repository Interface [#89](https://github.com/kbaggott1/FitFolio/issues/89)
+4. - [x] Create Users Repository Interface [#89](https://github.com/kbaggott1/FitFolio/issues/89)
 
 - [x] Add "About us" Page [Requirement #52](https://github.com/kbaggott1/FitFolio/issues/52)
 1. - [x] Add page navigation to the "About us" page [#53](https://github.com/kbaggott1/FitFolio/issues/53)
