@@ -74,13 +74,13 @@ The visual inspiration for FitFilo's user interface can be found in various diff
 #### [About Us Page](https://github.com/kbaggott1/FitFolio/wiki/Home#about-us-page)
 The "About Us" page serves to inform the user of exactly what we are trying to achieve with our fitness application. It will contain some text about motivation as developers and the issues we are looking to solve with out app. This page is non-functional, meaning there is no interactivity.
 
-<img src="https://github.com/kbaggott1/FitFolio/assets/98350514/8b9bf519-ee34-4c93-ae1f-75934a3b8df8" alt="drawing" width="200"/>
+<img src="https://github.com/kbaggott1/FitFolio/assets/98350514/f3915251-da49-4884-8ac0-8c04d5bc9ef9" alt="drawing" width="200"/>
 
 
 #### [Motivation Page](https://github.com/kbaggott1/FitFolio/wiki/Home#motivation-page)
 The "Motivation" page is a place where users can go to read about the benefits of exercising and the to read motivational quotes to get them ready for their workout. This page features two sections, one section called "Why Workout" which is dedicated to explain the benefits of exercise and another section filled with motivational quotes. This page will have no user interactivity or functionality.
 
-<img src="https://github.com/kbaggott1/FitFolio/assets/98350514/837ec3f4-4af9-4576-ad40-18e9a5b91e94" alt="drawing" width="200"/>
+<img src="https://github.com/kbaggott1/FitFolio/assets/98350514/f3603fa8-2563-4181-aa7d-344f26d742d7" alt="drawing" width="200"/>
 
 
 #### [Routine Overview Page](https://github.com/kbaggott1/FitFolio/wiki/Home#routine-overview-page)
@@ -98,7 +98,7 @@ The "Routine Viewer" page is the page where users will spend a majority of their
 #### [Login/Signup Page](https://github.com/kbaggott1/FitFolio/wiki/Home#login-page)
 The "Login/Signup" page offers users the choice to either login or signup to our application. They default option selected is login, which prompts the user to enter their email and password. If they input an incorrect email or password they will be notified of this through input validation. If they chose to sign up, they will be prompted with those same two options as well as a confirm password textbox, this also features input validation.
 
-<img alt="LoginPage" src="https://github.com/kbaggott1/FitFolio/assets/98350514/259412a8-5497-4ca4-ae0c-34baf8d11f24" width="200">
+<img alt="LoginPage" src="https://github.com/kbaggott1/FitFolio/assets/98350514/d4bb3556-0a73-4898-aa2e-85f3eda4e3d8" width="200">
 
 
 
