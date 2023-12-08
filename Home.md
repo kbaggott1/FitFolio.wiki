@@ -11,17 +11,27 @@ All these following criteria must be met by the time the app is complete.
 #### Database
 We need to store all information in a database.
 
-- Users table
-- Routines table
-- Exercises table
-- Workouts table
+- Users Collection
+- Routines Collection
+- Exercises Collection
+
+#### [Login/Sign Up](https://github.com/kbaggott1/FitFolio/wiki/Home#login-page)
+A page that allows the user to login or signup to the application
+
+- A Login Section where the user can login
+  - An email textbox where the user inputs their email
+  - A password textbox where the user inputs their password  
+- A Signup Section where the user can Signup
+  - An email textbox where the user inputs their new email
+  - A password textbox where the user inputs their new password
+  - A confirm password textbox where the user confirms their new password
 
 #### [Routine Overview](https://github.com/kbaggott1/FitFolio/wiki/Home#routine-overview)
 This page lists all the routines with their title and description.
 
 - All Exercise routines are listed on this page
   - All routines listed must display its name and description
-- Routine can be opened by clicking them and you have the option to edit or start a workout
+- Routine can be opened by clicking them and you have the option to edit them
 - Ability to add new routine by clicking a button
   - New routines must have a name, contain at least one exercise, and optionally a description of the routine
 
@@ -29,10 +39,8 @@ This page lists all the routines with their title and description.
 This page shows all exercises within a given routine.
 
 - All exercises (bicep curls, bench press) are displayed as a list
-- Number of sets and reps per exercise can be entered when a workout has started
-- Ability to start a routine, this will allow input of sets and reps
 - Ability to add a exercise to a routine by clicking a button
-  - Exercises must have a name, and instructions on how to perform them
+  - Exercises must have a name
 
 #### [About us](https://github.com/kbaggott1/FitFolio/wiki/Home#about-us)
 A static page that contains details about the authors of this project. This page should specify the motivations for creating this application.
@@ -45,13 +53,6 @@ A static page that should have some motivational quotes, tips on how to stay mot
 
 - Section explaining why people should exercise and the benefits of it
 - Section containing a list of motivational quotes
-
-#### [Statistics](https://github.com/kbaggott1/FitFolio/wiki/Home#statistics)
-A page containing graphs and stats showcasing interesting/useful data of your workouts.
-
-- A pie chart for what muscle groups are worked out the most
-- Information about average time to complete workouts
-- Information about average hours spent doing routines per week
 
 #### [Bottom Navigation Bar](https://github.com/kbaggott1/FitFolio/wiki/Home#bottom-navigation-bar)
 A bottom bar with different buttons will be used to switch between pages when clicked
@@ -94,15 +95,12 @@ The "Routine Viewer" page is the page where users will spend a majority of their
 <img src="https://github.com/kbaggott1/FitFolio/assets/98350514/09c074b5-f07f-4f64-a5ac-eff252fedd23" alt="drawing" width="200"/>
 
 
-#### [Statistics Page](https://github.com/kbaggott1/FitFolio/wiki/Home#statistics-page)
-The "Statistics" page offers users deep insight into their workout habits. By displaying how much users have worked each muscle group we allow users to modify their workout habits to better distribute their time at the gym. The second section focuses on the time spent working out. This allows users to see if they are hitting their exercise goals. As this page offers various data display formatting, it is interactive.
+#### [Login/Signup Page](https://github.com/kbaggott1/FitFolio/wiki/Home#login-page)
+The "Login/Signup" page offers users the choice to either login or signup to our application. They default option selected is login, which prompts the user to enter their email and password. If they input an incorrect email or password they will be notified of this through input validation. If they chose to sign up, they will be prompted with those same two options as well as a confirm password textbox, this also features input validation.
 
 <img src="https://github.com/kbaggott1/FitFolio/assets/98350514/f576f840-af98-40fe-bfa7-80332c226bd7" alt="drawing" width="200"/>
 
 
-
-### [Application Features](https://github.com/kbaggott1/FitFolio/wiki/Home#application-features)
-Describe the features of the application. A feature should be discussed in terms of the UI elements, user actions, the back-end functionality and the requirement(s) it is in service of. A feature should be indicated as a “Must-Have” or as a “Nice-to-Have”.
 
 ### [Coding Techniques/technologies:](https://github.com/kbaggott1/FitFolio/wiki/Home#coding-techniquestechnologies)
 The code for FitFolio will be composed entirely of Kotlin and JetPack Compose. Our Kotlin will be used when setting up the Routine and Exercise classes. These will be stored in their own files. Jetpack Compose is used very heavily throughout the project. For our theming we chose to use the Material Theming package to get the colors and UI remaining consistent. We use  NavHost to navigate between the various pages. To add out top and bottom bars we used the build in Scaffold component. Finally, for user input, we decided to use textFields.
@@ -128,26 +126,29 @@ The final milestone of the project boasts some of the most challenging to implem
 
 #### Must have:
 
-- [ ] Add Bottom Bar for navigation [#56](https://github.com/kbaggott1/FitFolio/issues/56)
+- [x] Add Bottom Bar for navigation [#56](https://github.com/kbaggott1/FitFolio/issues/56)
 
-- [ ] Set up Database for FitFolio [Requirement #72](https://github.com/kbaggott1/FitFolio/issues/72)
-1. - [ ] Add Users Table to Database [#73](https://github.com/kbaggott1/FitFolio/issues/73)
-2. - [ ] Add Routines Table to Database [#74](https://github.com/kbaggott1/FitFolio/issues/74)
-3. - [ ] Add Exercises Table to Database [#75](https://github.com/kbaggott1/FitFolio/issues/75)
-4. - [ ] Add Workouts Table to Database [#76](https://github.com/kbaggott1/FitFolio/issues/76)
+- [x] Set up Database for FitFolio [Requirement #72](https://github.com/kbaggott1/FitFolio/issues/72)
+1. - [x] Add Users Table to Database [#73](https://github.com/kbaggott1/FitFolio/issues/73)
+2. - [x] Add Routines Table to Database [#74](https://github.com/kbaggott1/FitFolio/issues/74)
+3. - [x] Add Exercises Table to Database [#75](https://github.com/kbaggott1/FitFolio/issues/75)
 
-- [ ] Add "About us" Page [Requirement #52](https://github.com/kbaggott1/FitFolio/issues/52)
-1. - [ ] Add page navigation to the "About us" page [#53](https://github.com/kbaggott1/FitFolio/issues/53)
-2. - [ ] Add written section in the "About us" page [#54](https://github.com/kbaggott1/FitFolio/issues/54)
-3. - [ ] Add documentation to the "About us" page [#55](https://github.com/kbaggott1/FitFolio/issues/55)
-- [ ] Add "Motivation" Page [Requirement #62](https://github.com/kbaggott1/FitFolio/issues/62)
-1. - [ ] Add page navigation to the "Motivation" page [#59](https://github.com/kbaggott1/FitFolio/issues/59)
-2. - [ ] Add written section in the "Motivation" page [#60](https://github.com/kbaggott1/FitFolio/issues/60)
-3. - [ ] Add documentation to the "Motivation" page [#61](https://github.com/kbaggott1/FitFolio/issues/61)
-- [ ] Add "Login" Page [Requirement #66](https://github.com/kbaggott1/FitFolio/issues/66)
-1. - [ ] Add page navigation to the "Login" page [#63](https://github.com/kbaggott1/FitFolio/issues/63)
-2. - [ ] Add written section in the "Login" page [#64](https://github.com/kbaggott1/FitFolio/issues/64)
-3. - [ ] Add documentation to the "Login" page [#65](https://github.com/kbaggott1/FitFolio/issues/65)
+- [x] Add "About us" Page [Requirement #52](https://github.com/kbaggott1/FitFolio/issues/52)
+1. - [x] Add page navigation to the "About us" page [#53](https://github.com/kbaggott1/FitFolio/issues/53)
+2. - [x] Add written section in the "About us" page [#54](https://github.com/kbaggott1/FitFolio/issues/54)
+3. - [x] Add documentation to the "About us" page [#55](https://github.com/kbaggott1/FitFolio/issues/55)
+- [x] Add "Motivation" Page [Requirement #62](https://github.com/kbaggott1/FitFolio/issues/62)
+1. - [x] Add page navigation to the "Motivation" page [#59](https://github.com/kbaggott1/FitFolio/issues/59)
+2. - [x] Add written section in the "Motivation" page [#60](https://github.com/kbaggott1/FitFolio/issues/60)
+3. - [x] Add documentation to the "Motivation" page [#61](https://github.com/kbaggott1/FitFolio/issues/61)
+- [x] Add "Login" Page [Requirement #66](https://github.com/kbaggott1/FitFolio/issues/66)
+1. - [x] Add page navigation to the "Login" page [#63](https://github.com/kbaggott1/FitFolio/issues/63)
+2. - [x] Add written section in the "Login" page [#64](https://github.com/kbaggott1/FitFolio/issues/64)
+3. - [x] Add documentation to the "Login" page [#65](https://github.com/kbaggott1/FitFolio/issues/65)
+
+- [x] Add Login and Signup Functionality
+1. - [x] Allow the user to sign up for an account
+2. - [x] Allow the user to sign in to their account
 
 #### Nice to have:
 
